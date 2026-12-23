@@ -31,18 +31,18 @@ class ActionsCDav
 		} elseif (GETPOST('status') != 1 && $action != "confirm_validateProject" || !isset($object->id) || $object->id <= 0)
 			return 0;
 
-		$CDAV_PROJ_USER_ROLE = $conf->global->CDAV_PROJ_USER_ROLE;        // to pick good user in project
-		$CDAV_TASK_USER_ROLE = $conf->global->CDAV_TASK_USER_ROLE;        // role to put on task
-		$CDAV_GENTASK_INI1 = $conf->global->CDAV_GENTASK_INI1;        // initial service
-		$CDAV_GENTASK_INI2 = $conf->global->CDAV_GENTASK_INI2;        // initial service
-		$CDAV_GENTASK_INI3 = $conf->global->CDAV_GENTASK_INI3;        // initial service
-		$CDAV_GENTASK_END1 = $conf->global->CDAV_GENTASK_END1;        // final service
-		$CDAV_GENTASK_END2 = $conf->global->CDAV_GENTASK_END2;        // final service
-		$CDAV_GENTASK_END3 = $conf->global->CDAV_GENTASK_END3;        // final service
-		$CDAV_GENTASK_SERVICE_TAG = $conf->global->CDAV_GENTASK_SERVICE_TAG;        // restrict services
-		$CDAV_EXTRAFIELD_DURATION = $conf->global->CDAV_EXTRAFIELD_DURATION;        // duration in propaldet & commandedet extrafields
-		$CDAV_TASK_HOUR_INI = $conf->global->CDAV_TASK_HOUR_INI;        // begining of a working day
-		$CDAV_TASK_HOUR_END = $conf->global->CDAV_TASK_HOUR_END;        // ending of a working day
+		$CDAV_PROJ_USER_ROLE = getDolGlobalString("CDAV_PROJ_USER_ROLE");        // to pick good user in project
+		$CDAV_TASK_USER_ROLE = getDolGlobalString("CDAV_TASK_USER_ROLE");        // role to put on task
+		$CDAV_GENTASK_INI1 = getDolGlobalString("CDAV_GENTASK_INI1");        // initial service
+		$CDAV_GENTASK_INI2 = getDolGlobalString("CDAV_GENTASK_INI2");        // initial service
+		$CDAV_GENTASK_INI3 = getDolGlobalString("CDAV_GENTASK_INI3");        // initial service
+		$CDAV_GENTASK_END1 = getDolGlobalString("CDAV_GENTASK_END1");        // final service
+		$CDAV_GENTASK_END2 = getDolGlobalString("CDAV_GENTASK_END2");        // final service
+		$CDAV_GENTASK_END3 = getDolGlobalString("CDAV_GENTASK_END3");        // final service
+		$CDAV_GENTASK_SERVICE_TAG = getDolGlobalString("CDAV_GENTASK_SERVICE_TAG");        // restrict services
+		$CDAV_EXTRAFIELD_DURATION = getDolGlobalString("CDAV_EXTRAFIELD_DURATION");        // duration in propaldet & commandedet extrafields
+		$CDAV_TASK_HOUR_INI = getDolGlobalString("CDAV_TASK_HOUR_INI");        // begining of a working day
+		$CDAV_TASK_HOUR_END = getDolGlobalString("CDAV_TASK_HOUR_END");        // ending of a working day
 
 		if (isset($conf->global->WEEE_PRODUCT_ID) && intval($conf->global->WEEE_PRODUCT_ID) != 0)
 			$WEEE_PRODUCT_ID = intval($conf->global->WEEE_PRODUCT_ID);        // DEEE ?
